@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "board-game-creator": {
+      "type": "streamable-http",
+      "url": "https://mcp.thelastboardgame.com/mcp"
+    }
+  }
+}

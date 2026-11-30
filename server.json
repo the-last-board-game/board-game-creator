@@ -1,0 +1,41 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.thelastboardgame/studio",
+  "title": "Board Game Creator",
+  "description": "Create board games, play with friends online, and when ready, play at the table on our board set.",
+  "version": "0.1.2",
+  "websiteUrl": "https://create.thelastboardgame.com",
+  "repository": {
+    "url": "https://github.com/the-last-board-game/board-game-creator",
+    "source": "github"
+  },
+  "icons": [
+    {
+      "src": "https://thelastboardgame.com/icon-512.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "512x512"
+      ]
+    },
+    {
+      "src": "https://thelastboardgame.com/icon-192.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "192x192"
+      ]
+    },
+    {
+      "src": "https://thelastboardgame.com/favicon.svg",
+      "mimeType": "image/svg+xml",
+      "sizes": [
+        "any"
+      ]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.thelastboardgame.com/mcp"
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "name": "board-game-creator",
+  "version": "0.1.2",
+  "description": "Create, test, and play original board games right in chat with an interactive 36-tile board, online multiplayer links, and The Last Board Game set.",
+  "mcpServers": {
+    "board-game-creator": {
+      "httpUrl": "https://mcp.thelastboardgame.com/mcp"
+    }
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "name": "board-game-creator",
+  "version": "0.1.2",
+  "description": "Create, test, and play original board games right in chat with an interactive 36-tile board, online multiplayer links, and The Last Board Game set.",
+  "author": {
+    "name": "Fifth Axiom d.o.o.",
+    "email": "info@thelastboardgame.com",
+    "url": "https://thelastboardgame.com"
+  },
+  "homepage": "https://thelastboardgame.com",
+  "privacyPolicyUrl": "https://thelastboardgame.com/privacy",
+  "repository": "https://github.com/the-last-board-game/board-game-creator",
+  "license": "MIT",
+  "keywords": [
+    "board-games",
+    "game-design",
+    "tabletop",
+    "multiplayer",
+    "mcp-apps",
+    "interactive",
+    "the-last-board-game"
+  ]
+}
