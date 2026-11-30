@@ -3,7 +3,7 @@
   "name": "com.thelastboardgame/studio",
   "title": "Board Game Creator",
   "description": "Create board games, play with friends online, and when ready, play at the table on our board set.",
-  "version": "0.1.2",
+  "version": "0.1.3",
   "websiteUrl": "https://create.thelastboardgame.com",
   "repository": {
     "url": "https://github.com/the-last-board-game/board-game-creator",
