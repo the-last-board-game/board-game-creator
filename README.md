@@ -1,9 +1,8 @@
 # Board Game Creator
 
-Create, test, and play original board games right in chat. Start from scratch or a template, customize the rules and tile art, and try your game on an interactive 36-tile board. When it is ready, share a link to play with friends online—or bring it to the table on [The Last Board Game](https://thelastboardgame.com) set.
+Create, test, and play original board games right in chat. Start from scratch or a template, customize the rules and tile art, and try your game on an interactive board. When it’s ready, share a link to play with friends online—or bring it to the table on [The Last Board Game](https://thelastboardgame.com) set.
 
-- **Remote MCP Endpoint:** `https://mcp.thelastboardgame.com/mcp` (Streamable HTTP + OAuth 2.1 with Dynamic Client Registration; guest playtesting and creation supported without an account)
-- **Inline Interactive Board:** Supports **MCP Apps** (`ui://lastgame/studio.html`) in Claude, ChatGPT, Google Antigravity, Cursor, and VS Code
+- **Free to start:** Create and playtest right away (with or without an account), and sign in with a free account whenever you want to share an online multiplayer link with friends.
 - **Design Studio:** [create.thelastboardgame.com](https://create.thelastboardgame.com) · **Guides:** [create.thelastboardgame.com/guides](https://create.thelastboardgame.com/guides)
 
 ---
