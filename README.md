@@ -23,7 +23,7 @@ Install **Board Game Creator** from the [Claude Connectors Directory](https://cl
 ### Google Antigravity
 Install **Board Game Creator** from the Agent Marketplace, or via the CLI:
 ```bash
-agy plugin install https://github.com/the-last-board-game/board-game-creator
+agy plugin install https://github.com/thelastboardgame/board-game-creator
 ```
 
 ### Cursor
@@ -45,7 +45,7 @@ claude mcp add --transport http board-game-creator https://mcp.thelastboardgame.
 
 ### Gemini CLI
 ```bash
-gemini extensions install https://github.com/the-last-board-game/board-game-creator
+gemini extensions install https://github.com/thelastboardgame/board-game-creator
 ```
 
 ### VS Code
